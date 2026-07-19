@@ -1,0 +1,10 @@
+[project]
+name = "agenthitler"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "google-genai>=2.8.0",
+    "mcp[cli]>=1.27.2",
+]
